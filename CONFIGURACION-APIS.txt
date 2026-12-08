@@ -1,0 +1,31 @@
+VENRAPIDO — CONFIGURACIÓN DE APIS Y CLAVES
+==========================================
+
+Este repositorio no incluye claves reales. Usa tus propios servicios.
+
+1) CLIENTE ANDROID (valores públicos)
+   Copia el ejemplo y completa tu entorno:
+     cp .env.example .env
+
+     SUPABASE_URL=https://TU_PROYECTO.supabase.co
+     SUPABASE_ANON_KEY=TU_ANON_KEY
+     GOOGLE_MAPS_KEY=TU_CLAVE_DE_MAPS
+     USE_MOCK_PAYMENTS=true
+
+2) SECRETOS DEL SERVIDOR (Supabase Edge Functions)
+   Se configuran en Supabase, NUNCA en la app Android ni en el repositorio:
+     supabase secrets set \
+       SUPABASE_SERVICE_ROLE_KEY=... \
+       PAYMENT_WEBHOOK_SECRET=... \
+       VERIPAY_API_KEY=... \
+       GOOGLE_MAPS_KEY=... \
+       BCV_RATE_VES=...
+
+   La clave service_role solo debe existir en el servidor.
+
+3) ANDROID SDK
+   android/local.properties contiene la ruta de tu SDK y es local.
+   Ya está ignorado por git; no lo subas.
+
+4) ARCHIVOS QUE NUNCA DEBES SUBIR
+   .env   *.jks   *.keystore   local.properties   build/   .gradle/   .kotlin/

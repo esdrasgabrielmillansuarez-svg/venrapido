@@ -1,0 +1,22 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+/app/captures/
+.externalNativeBuild/
+.cxx/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Sistema
+.DS_Store
